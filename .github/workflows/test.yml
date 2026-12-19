@@ -15,9 +15,9 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: sbt/setup-sbt@7e114eae4f32ec3f93c851c2793376a77f384409 # v1.5.15
-      - uses: nationalarchives/tdr-github-actions/.github/actions/run-git-secrets@5a96b84cf82bce1371168cc31cb89f88cad86763 # v0.0.53
-      - uses: nationalarchives/tdr-github-actions/.github/actions/slack-send@5a96b84cf82bce1371168cc31cb89f88cad86763 # v0.0.53
+      - uses: sbt/setup-sbt@9491e4c02f17d1c7117b88ca1d882a6eb61c1895 # v1.6.1
+      - uses: nationalarchives/tdr-github-actions/.github/actions/run-git-secrets@fa22b3cd9d3e004026708695974b554cecfc5119 # v0.0.56
+      - uses: nationalarchives/tdr-github-actions/.github/actions/slack-send@fa22b3cd9d3e004026708695974b554cecfc5119 # v0.0.56
         if: failure()
         with:
           message: ":warning: Secrets found in repository ${{ inputs.repo-name }}"
